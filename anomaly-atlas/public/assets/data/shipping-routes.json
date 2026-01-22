@@ -1,0 +1,103 @@
+[
+  {
+    "id": "asia-europe",
+    "name": "Asia to Europe Corridor",
+    "region": "Indian Ocean",
+    "path": [
+      { "lat": 22.5, "lon": 114.1 },
+      { "lat": 13.0, "lon": 100.5 },
+      { "lat": 5.0, "lon": 80.0 },
+      { "lat": 12.0, "lon": 51.0 },
+      { "lat": 13.5, "lon": 42.5 },
+      { "lat": 30.0, "lon": 32.5 },
+      { "lat": 35.0, "lon": 24.0 },
+      { "lat": 36.0, "lon": 5.5 },
+      { "lat": 51.5, "lon": 3.5 }
+    ]
+  },
+  {
+    "id": "transpacific-north",
+    "name": "Transpacific North Route",
+    "region": "Pacific Ocean",
+    "path": [
+      { "lat": 35.5, "lon": 139.8 },
+      { "lat": 40.0, "lon": 170.0 },
+      { "lat": 45.0, "lon": -170.0 },
+      { "lat": 48.0, "lon": -130.0 },
+      { "lat": 47.5, "lon": -122.5 }
+    ]
+  },
+  {
+    "id": "transpacific-south",
+    "name": "Transpacific South Route",
+    "region": "Pacific Ocean",
+    "path": [
+      { "lat": 22.5, "lon": 114.1 },
+      { "lat": 20.0, "lon": 130.0 },
+      { "lat": 15.0, "lon": 160.0 },
+      { "lat": 20.0, "lon": -150.0 },
+      { "lat": 33.8, "lon": -118.2 }
+    ]
+  },
+  {
+    "id": "atlantic-crossing",
+    "name": "North Atlantic Crossing",
+    "region": "Atlantic Ocean",
+    "path": [
+      { "lat": 51.5, "lon": 3.5 },
+      { "lat": 50.0, "lon": -10.0 },
+      { "lat": 45.0, "lon": -35.0 },
+      { "lat": 40.7, "lon": -74.0 }
+    ]
+  },
+  {
+    "id": "south-america-europe",
+    "name": "South America to Europe",
+    "region": "Atlantic Ocean",
+    "path": [
+      { "lat": -23.9, "lon": -46.3 },
+      { "lat": -15.0, "lon": -30.0 },
+      { "lat": 10.0, "lon": -25.0 },
+      { "lat": 36.0, "lon": -5.5 },
+      { "lat": 51.5, "lon": 3.5 }
+    ]
+  },
+  {
+    "id": "cape-of-good-hope",
+    "name": "Cape of Good Hope Route",
+    "region": "Southern Ocean",
+    "path": [
+      { "lat": 1.3, "lon": 103.8 },
+      { "lat": -6.0, "lon": 80.0 },
+      { "lat": -20.0, "lon": 55.0 },
+      { "lat": -34.0, "lon": 18.5 },
+      { "lat": -15.0, "lon": -5.0 },
+      { "lat": 6.0, "lon": -1.0 }
+    ]
+  },
+  {
+    "id": "middle-east-asia",
+    "name": "Middle East to Asia",
+    "region": "Arabian Sea",
+    "path": [
+      { "lat": 26.0, "lon": 56.5 },
+      { "lat": 20.0, "lon": 66.0 },
+      { "lat": 15.0, "lon": 73.0 },
+      { "lat": 10.0, "lon": 80.0 },
+      { "lat": 1.3, "lon": 103.8 }
+    ]
+  },
+  {
+    "id": "australia-japan",
+    "name": "Australia to Japan Corridor",
+    "region": "Western Pacific",
+    "path": [
+      { "lat": -33.9, "lon": 151.2 },
+      { "lat": -20.0, "lon": 155.0 },
+      { "lat": 0.0, "lon": 145.0 },
+      { "lat": 20.0, "lon": 135.0 },
+      { "lat": 35.5, "lon": 139.8 }
+    ]
+  }
+]
+
